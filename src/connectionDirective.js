@@ -3,7 +3,8 @@ import { MapperKind, getDirective, mapSchema } from '@graphql-tools/utils'
 import { TransformObjectFields, wrapSchema } from '@graphql-tools/wrap'
 import {
   GraphQLObjectType,
-  GraphQLScalarType,
+  GraphQLID,
+  GraphQLInt,
   GraphQLNonNull,
   defaultFieldResolver
 } from 'graphql'
@@ -192,14 +193,10 @@ function getConnectionType(typeName) {
 function getConnectionArgs() {
   return {
     first: {
-      type: new GraphQLScalarType({
-        name: 'Int'
-      })
+      type: GraphQLInt
     },
     after: {
-      type: new GraphQLScalarType({
-        name: 'ID'
-      })
+      type: GraphQLID
     }
   }
 }
