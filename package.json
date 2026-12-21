@@ -56,7 +56,7 @@
     "mercurius-codegen": "^6.0.1",
     "pg": "^8.11.3",
     "prettier": "^3.1.1",
-    "tstyche": "^7.0.0"
+    "tstyche": "^8.0.0"
   },
   "lint-staged": {
     "*.{js,jsx}": "eslint --cache --fix"
